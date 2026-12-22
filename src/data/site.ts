@@ -4,7 +4,7 @@ export const studio = {
   name: "Senpai Tattoo Studio",
   tagline:
     "Studio di tatuaggi. Disegniamo sulla pelle come si disegna una tavola manga: linea decisa, inchiostro che resta.",
-  days: "Lun — Sab",
+  days: "Lun — Ven",
   hours: "10:30 — 19:30",
   address: "Via degli Studi 5",
   city: "Paternò (CT)",
